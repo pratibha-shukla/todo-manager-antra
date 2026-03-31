@@ -1,0 +1,36 @@
+{
+
+  "name": "expresstodolist",
+
+  "version": "0.0.0",
+
+  "private": true,
+
+  "scripts": {
+
+    "start": "node ./bin/www.js"
+
+  },
+
+  "dependencies": {
+
+    "bcrypt": "^6.0.0",
+
+    "cookie-parser": "~1.4.4",
+
+    "debug": "~2.6.9",
+
+    "express": "^4.22.1",
+
+    "http-errors": "~1.6.3",
+
+    "jade": "^0.29.0",
+
+    "jsonwebtoken": "^9.0.3",
+
+    "morgan": "^1.10.1"
+
+  }
+
+}
+
